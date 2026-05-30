@@ -1,0 +1,42 @@
+[
+  {
+    "id": "prod-50",
+    "nombre": "Café Sello Rojo 500g",
+    "categoria": "Despensa",
+    "precio": 14500,
+    "stock": 150,
+    "bodega": "Medellín-Sur"
+  },
+  {
+    "id": "prod-51",
+    "nombre": "Leche Alquería Entera 1L",
+    "categoria": "Lácteos",
+    "precio": 4300,
+    "stock": 15,
+    "bodega": "Medellín-Centro"
+  },
+  {
+    "id": "prod-52",
+    "nombre": "Aguacate Haz x1kg",
+    "categoria": "Fruver",
+    "precio": 8500,
+    "stock": 45,
+    "bodega": "Medellín-Sur"
+  },
+  {
+    "id": "prod-53",
+    "nombre": "Arroz Diana Flor 1kg",
+    "categoria": "Despensa",
+    "precio": 4900,
+    "stock": 200,
+    "bodega": "Medellín-Norte"
+  },
+  {
+    "id": "prod-54",
+    "nombre": "Arepas de Maíz Blanco Paisa x5",
+    "categoria": "Refrigerados",
+    "precio": 3200,
+    "stock": 80,
+    "bodega": "Medellín-Centro"
+  }
+]
